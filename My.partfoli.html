@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0ea5e9">
+    <title> Ollayorov Valijon — Veb dasturchi portfeli</title>
+    <meta name="description" content="Ollayorov Valijon portfeli — tez, qulay va zamonaviy veb ilovalar.">
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="my.partfoli">
+    <link rel="stylesheet" href="./My.partfoli.css">
+    
+</head>
+<body>
+    <a class="skip-link" href="#main">Asosiy qismga o'tish</a>
+    <header class="site-header" role="banner">
+        <nav class="nav container" aria-label="Primary">
+            <a href="/" class="logo" aria-label="Bosh sahifaga qaytish">
+                <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#22d3ee"></stop>
+                            <stop offset="100%" stop-color="#0ea5e9"></stop>
+                        </linearGradient>
+                    </defs>
+                    <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#g)"></rect>
+                    <path d="M14 30L24 12l10 18h-4l-6-11-6 11h-4z" fill="#0b1220"></path>
+                </svg>
+                <span>Valijon</span>
+            </a>
+            <button class="nav-toggle" aria-label="Navigatsiyani almashtirish" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#skills">Ko'nikmalar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        
+        
+    <section id="home" class="hero container">
+        <div class="hero-content">
+            <p class="eyebrow">Uzbekistan</p>
+            <h1>
+                Ollayorov <span class="accent">Valijon</span>
+            </h1>
+            <p class="subtitle">Web dasturchi </p>
+            <div class="cta">
+                <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+            </div>
+            <ul class="social">
+                <li><a href="https://github.com/Valiko10" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
+                <li><a href="https://valijonollayorov2010@gmail.com" aria-label="Email">Email</a></li>
+            </ul>
+        </div>
+        <div class="surat">
+            <img src="./photo_2025-01-31_18-04-41.jpg" alt="Ollayorov Valijon portrait" class="portrait">
+        </div>
+    </section>
+
+    <section id="about" class="section container">
+        <div class="section-head">
+            <h2>Men haqimda</h2>
+            <p>Men zamonaviy veb ilovalarini samaradorlik va qulaylikka e'tibor qaratgan holda ishlab chiqaman.</p>
+        </div>
+        <div class="about-grid">
+            <div>
+                <h3>Shaxsiy ma'lumotlar</h3>
+                <ul class="checklist">
+                    <li>Maktab O'quvchisi</li>
+                    <li>Web dasturlashda tajriba yoq</li>
+                    <li>15 yosh, Xorazm Tuproqqala</li>
+                    <li>Muhammad Al-Xorazmiy vorislari loyihasida bilim oluvchi</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Ollayorov Valijon</h3>
+                <ul class="checklist">
+                    <li>yosh dasturchi</li>
+                    <li>Jamoa bilan ishlash ko'nikmalar yo'q </li>
+                    <li>Futbol bilan muntazam shug'ullanuvchi inson</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section container">
+        <div class="section-head">
+            <h2>Ko'nikmalar</h2>
+            <p>Doimiy foydalanadigan texnologiyalar va vositalarim.</p>
+        </div>
+        <ul class="tags">
+            <li>CSS</li><li>HTML</li><li>Python</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section container">
+        <div class="section-head">
+            <h2>Aloqa</h2>
+            <p>Men bilan bog'lanish</p>
+        </div>
+        <form class="contact-form" name="contact" method="post">
+            <input type="hidden" name="csrfmiddlewaretoken" value="LnXbRFrR1NyZVHjgAnohu8Mf7Tm87yrXouqvhDnfhWLkL6LtgJoKRIScHnNcPfhx">
+            <div class="grid-2">
+                <label>
+                    <span>Ism</span>
+                    <input required="" name="name" autocomplete="name">
+                </label>
+                <label>
+                    <span>Elektron pochta</span>
+                    <input required="" name="email" type="email" autocomplete="email">
+                </label>
+            </div>
+            <label>
+                <span>Xabar</span>
+                <textarea required="" name="message" rows="5"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Yuborish</button>
+        </form>
+    </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year">2025</span>Ollayorov Valijon. Barcha huquqlar himoyalangan.</p>
+            <a class="btn btn-ghost" href="#home">Yuqoriga</a>
+        </div>
+    </footer>
+
+    <script src="/static/main.js" defer=""></script>
+
+
+
+
+
+
+</body></html>
